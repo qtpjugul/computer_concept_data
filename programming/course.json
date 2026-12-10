@@ -1,0 +1,31 @@
+{
+  "id": "programming",
+  "title_hi": "प्रोग्रामिंग",
+  "title_en": "Programming",
+  "modules": [
+    {
+      "id": "java",
+      "title_hi": "जावा",
+      "title_en": "Java",
+      "file": "modules/java.json",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "advanced_java",
+      "title_hi": "एडवांस जावा",
+      "title_en": "Advanced Java",
+      "file": "modules/advanced_java.json",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "python",
+      "title_hi": "पायथन",
+      "title_en": "Python",
+      "file": "modules/python.json",
+      "enabled": true,
+      "order": 3
+    }
+  ]
+}
