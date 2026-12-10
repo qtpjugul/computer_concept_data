@@ -1,0 +1,23 @@
+{
+  "id": "java",
+  "title_hi": "जावा प्रोग्रामिंग",
+  "title_en": "Java Programming",
+  "chapters": [
+    {
+      "id": "java_chapter_01",
+      "title_hi": "जावा का परिचय",
+      "title_en": "Introduction to Java",
+      "file": "chapters/java_chapter_01.json",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "java_chapter_02",
+      "title_hi": "जावा इंस्टॉलेशन",
+      "title_en": "Java Installation",
+      "file": "chapters/java_chapter_02.json",
+      "enabled": true,
+      "order": 2
+    }
+  ]
+}
