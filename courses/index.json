@@ -1,0 +1,37 @@
+{
+  "courses": [
+    {
+      "id": "computer_basics",
+      "title_hi": "कंप्यूटर बेसिक्स",
+      "title_en": "Computer Basics",
+      "description_hi": "कंप्यूटर की शुरुआती जानकारी",
+      "description_en": "Learn computer fundamentals",
+      "icon": "computer",
+      "folder": "computer_basics",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "programming",
+      "title_hi": "प्रोग्रामिंग",
+      "title_en": "Programming",
+      "description_hi": "Programming Languages सीखें",
+      "description_en": "Learn programming languages",
+      "icon": "code",
+      "folder": "programming",
+      "enabled": false,
+      "order": 2
+    },
+    {
+      "id": "software_testing",
+      "title_hi": "सॉफ्टवेयर टेस्टिंग",
+      "title_en": "Software Testing",
+      "description_hi": "Software Testing और Automation सीखें",
+      "description_en": "Learn software testing and automation",
+      "icon": "bug",
+      "folder": "software_testing",
+      "enabled": false,
+      "order": 3
+    }
+  ]
+}
