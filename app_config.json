@@ -1,1 +1,13 @@
 
+{
+  "ads": {
+    "enabled": true,
+    "home_screen": true,
+    "course_screen": true,
+    "chapter_screen": true,
+    "lesson_screen": true,
+    "native_ad_frequency": 5,
+    "banner_enabled": true,
+    "interstitial_enabled": true
+  }
+}
