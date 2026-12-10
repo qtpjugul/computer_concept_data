@@ -1,0 +1,33 @@
+{
+  "id": "java_chapter_01",
+  "title_hi": "जावा का परिचय",
+  "title_en": "Introduction to Java",
+  "lessons": [
+    {
+      "id": "lesson_01",
+      "title_hi": "जावा क्या है?",
+      "title_en": "What is Java?",
+      "content": [
+        {
+          "type": "heading",
+          "text_hi": "जावा का परिचय",
+          "text_en": "Introduction to Java"
+        },
+        {
+          "type": "paragraph",
+          "text_hi": "जावा एक लोकप्रिय प्रोग्रामिंग भाषा है।",
+          "text_en": "Java is a popular programming language."
+        },
+        {
+          "type": "image",
+          "url": "images/java_intro.png"
+        },
+        {
+          "type": "code",
+          "language": "java",
+          "code": "public class Main {\n public static void main(String[] args) {\n System.out.println(\"Hello Java\");\n }\n}"
+        }
+      ]
+    }
+  ]
+}
