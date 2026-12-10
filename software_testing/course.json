@@ -1,1 +1,40 @@
 
+{
+  "id": "software_testing",
+  "title_hi": "सॉफ्टवेयर टेस्टिंग",
+  "title_en": "Software Testing",
+  "modules": [
+    {
+      "id": "testing_basics",
+      "title_hi": "टेस्टिंग बेसिक्स",
+      "title_en": "Testing Basics",
+      "file": "modules/testing_basics.json",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "selenium",
+      "title_hi": "सेलेनियम",
+      "title_en": "Selenium",
+      "file": "modules/selenium.json",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "playwright",
+      "title_hi": "प्लेराइट",
+      "title_en": "Playwright",
+      "file": "modules/playwright.json",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "qtp_uft",
+      "title_hi": "QTP / UFT",
+      "title_en": "QTP / UFT",
+      "file": "modules/qtp_uft.json",
+      "enabled": true,
+      "order": 4
+    }
+  ]
+}
