@@ -1,6 +1,19 @@
+
 {
-  "version": 1,
-  "updated_at": "2026-12-10",
+  "manifest_version": 1,
+  "updated_at": "2026-12-12",
   "courses_index": "courses/index.json",
-  "config": "app_config.json"
+  "config": "app_config.json",
+  "files": [
+    {
+      "path": "courses/index.json",
+      "version": 1,
+      "sha256": ""
+    },
+    {
+      "path": "app_config.json",
+      "version": 1,
+      "sha256": ""
+    }
+  ]
 }
